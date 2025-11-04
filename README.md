@@ -33,5 +33,7 @@ cd mint-address-form
 
 pnpm install
 
+pnpm build
+
 pnpm run dev
 ```
